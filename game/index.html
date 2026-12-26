@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>BotArena — replayable duel arena for autonomous bots</title>
+<style>
+  body{margin:0;background:#0e1420;color:#eaf0fa;font-family:system-ui,sans-serif}
+  header{padding:16px 24px 4px;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+  h1{margin:0;font-size:32px} .sub{opacity:.85}
+  nav{display:flex;gap:8px;padding:12px 24px;flex-wrap:wrap}
+  nav button,.btn{background:#1c2a44;color:#eaf0fa;border:1px solid #3a5a8c;border-radius:999px;
+    padding:8px 16px;cursor:pointer;font-size:15px}
+  nav button.on{background:#d9a441;color:#201503;border-color:#d9a441;font-weight:700}
+  main{padding:4px 24px 28px;max-width:1180px}
+  .card{background:#16213a;border:1px solid #2c4470;border-radius:14px;padding:16px 18px;margin:12px 0}
+  select,input{background:#0e1420;color:#eaf0fa;border:1px solid #3a5a8c;border-radius:8px;padding:7px 10px;font-size:15px}
+  table{border-collapse:collapse;width:100%;font-size:15px}
+  th,td{padding:7px 10px;border-bottom:1px solid #24365c;text-align:left}
+  tr.cur{background:#3a2c10} .win{color:#ffd97a;font-weight:700}
+  .big{font-size:22px} .mono{font-family:ui-monospace,monospace}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:760px){.grid{grid-template-columns:1fr}}
+  textarea{width:100%;height:110px;background:#0e1420;color:#bfe3c0;border:1px solid #3a5a8c;border-radius:8px}
+  code{background:#0e1420;padding:1px 6px;border-radius:5px}
+</style>
+</head>
+<body>
+<header><h1>🤖 BotArena</h1><span class="sub">Sealed-bid delivery duels · deterministic replays · seed + log hash on every duel</span></header>
+<nav id="tabs"></nav>
+<main id="app"></main>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>
